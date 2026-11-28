@@ -1,0 +1,13 @@
+{
+  "name": "inference-output-truncation-recovery-validator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "流式输出截断解析器与续传规划器（不接入真实推理引擎）",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
